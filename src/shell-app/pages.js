@@ -155,7 +155,7 @@
       obs.createEl("p", { text: "In your Obsidian vault, open the page “Export progress for the website” and press Export. It saves a file called Materials progress export.json in the vault folder. Import that file above, once on any device (sync carries it to the rest)." });
 
       // --- desktop and phone apps
-      const dk = card("Get the app", "oc-set-app"); dk.closest(".oc-card, section, .oc-set-card, .oc-set-app").style.display = "none";   // no desktop build for Materials yet
+      const dk = card("Get the app", "oc-set-app");
       if (/MaterialsDesktop/.test(navigator.userAgent)) dk.createEl("p", { text: "You're using the Materials desktop app. It updates itself from the website every time it starts." });
       else {
         dk.createEl("p", { text: "Download Materials for Windows or Mac. It runs in its own window, works offline and uses the same cloud sync as the website." });

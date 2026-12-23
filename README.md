@@ -7,6 +7,9 @@ A materials science revision app from A-level to the third year of a university 
 - **47 trainers** with a topic picker (chapter or subtopic), plus **40 quick trainers in every chapter** (1,080 in all), about 13,500 generated calculation questions (answers accepted with or without units), a 1,080-question bank, 67 papers with mark schemes and 100 mini papers.
 - Light and dark mode, offline use, spaced review, progress, badges and sync, as in the other apps. Progress is stored under its own name, so it does not mix with theirs.
 
+## Desktop app
+Windows and Mac downloads are on the [materials-desktop release](https://github.com/SNFishy/materials/releases/tag/materials-desktop). The source is `src/desktop/`, and `.github/workflows/desktop.yml` rebuilds it whenever the site changes.
+
 ## Build
 Needs Python 3 with `sympy`. The site is the root of the repo; the sources are in `src/`.
 
