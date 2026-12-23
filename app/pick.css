@@ -1,0 +1,44 @@
+:root { --z-acc-rgb: 108, 92, 231; } html.z-dark { --z-acc-rgb: 139, 124, 246; }
+/* ---------- the pill (Switch subtopic / Practise a topic) */
+#oc-page .oc-topic, .oc-topic { display: inline-flex; align-items: center; gap: 10px; max-width: 100%; min-width: 0; height: auto; padding: 6px 14px 6px 6px; border: 0; border-radius: 999px; cursor: pointer;
+  background: var(--z-card); color: var(--z-ink); box-shadow: var(--z-shadow), inset 0 0 0 1px var(--z-line); font: 700 14px/1.2 var(--font-text-theme, "Plus Jakarta Sans", system-ui, sans-serif); transition: box-shadow .2s; }
+#oc-page .oc-topic:hover, #oc-page .oc-topic.is-open, .oc-topic:hover, .oc-topic.is-open { box-shadow: var(--z-shadow), inset 0 0 0 2px rgba(var(--z-acc-rgb), .45); }
+.oc-topic .oc-topic-n { flex: none; min-width: 30px; height: 30px; padding: 0 7px; box-sizing: border-box; display: grid; place-items: center; border-radius: 999px; font-style: normal; font-size: 12px; font-weight: 800;
+  background: rgba(var(--z-acc-rgb), .12); color: var(--z-acc); }
+.oc-topic.is-set .oc-topic-n { background: linear-gradient(135deg, var(--z-acc2), var(--z-acc)); color: #fff; }
+.oc-topic .oc-topic-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.oc-topic svg { flex: none; color: var(--z-muted); transition: transform .2s; }
+.oc-topic.is-open svg { transform: rotate(180deg); }
+
+/* ---------- the popover menu */
+.oc-pop { position: fixed; z-index: 200; overflow-y: auto; overscroll-behavior: contain; padding: 10px; box-sizing: border-box; border-radius: 20px; background: var(--z-card); color: var(--z-ink);
+  box-shadow: 0 24px 60px -18px rgba(40, 30, 120, .45), 0 0 0 1px var(--z-line); font-family: var(--font-text-theme, "Plus Jakarta Sans", system-ui, sans-serif); animation: ocPop .16s ease-out; scrollbar-width: thin; }
+@keyframes ocPop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+.oc-pop-h { display: block; padding: 4px 10px 8px; font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--z-faint); }
+.oc-pop-i { width: 100%; display: flex; align-items: center; gap: 12px; padding: 8px 10px; border: 0; border-radius: 14px; background: none; color: inherit; text-align: left; cursor: pointer; font: inherit; }
+.oc-pop-i:hover { background: var(--z-card2); }
+.oc-pop-i i { flex: none; min-width: 34px; height: 34px; padding: 0 6px; box-sizing: border-box; display: grid; place-items: center; border-radius: 11px; font-style: normal; font-size: 12px; font-weight: 800;
+  background: rgba(var(--z-acc-rgb), .10); color: var(--z-acc); }
+.oc-pop-i span { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.oc-pop-i b { font-size: 14px; font-weight: 700; line-height: 1.25; }
+.oc-pop-i small { font-size: 12px; color: var(--z-faint); font-weight: 500; }
+.oc-pop-i em { font-style: normal; font-size: 18px; color: var(--z-faint); transition: transform .2s; padding: 0 4px; }
+.oc-pop-g.is-open > .oc-pop-i em { transform: rotate(90deg); color: var(--z-acc); }
+.oc-pop-i.is-on { background: rgba(var(--z-acc-rgb), .14); }
+.oc-pop-i.is-on i { background: linear-gradient(135deg, var(--z-acc2), var(--z-acc)); color: #fff; }
+.oc-pop-kids { display: none; margin: 2px 0 6px 22px; padding-left: 8px; border-left: 2px solid rgba(var(--z-acc-rgb), .14); }
+.oc-pop-g.is-open > .oc-pop-kids { display: block; }
+.oc-pop-i.is-kid { padding: 6px 8px; }
+.oc-pop-i.is-kid i { min-width: 40px; height: 28px; border-radius: 9px; }
+.oc-pop-i.is-kid b { font-size: 13px; font-weight: 600; }
+
+/* trainers: the topic pill sits in the filter row */
+.ot .tr-topic { gap: 10px; flex-wrap: wrap; }
+.ot .tr-topic .oc-topic { max-width: min(100%, 460px); }
+.ot .tr-range { display: inline-flex; align-items: center; gap: 6px; }
+#oc-page .markdown-preview-sizer .oc-topic, #oc-page .oc-topic { justify-content: flex-start !important; background: var(--z-card) !important; color: var(--z-ink) !important; }
+body .oc-pop button.oc-pop-i { height: auto !important; min-height: 0 !important; border: 0 !important; box-shadow: none !important; background: none !important; margin: 0 0 2px !important; padding: 8px 10px !important; border-radius: 14px !important; color: var(--z-ink) !important; font-weight: 400 !important; justify-content: flex-start !important; white-space: normal !important; }
+body .oc-pop button.oc-pop-i:hover { background: var(--z-card2) !important; }
+body .oc-pop button.oc-pop-i.is-on { background: rgba(var(--z-acc-rgb), .14) !important; }
+body .oc-pop button.oc-pop-i.is-kid { padding: 6px 8px !important; }
+#oc-page .markdown-preview-sizer .oc-topic, #oc-page .oc-topic { justify-content: flex-start !important; height: auto !important; padding: 6px 14px 6px 6px !important; }
