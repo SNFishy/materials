@@ -44,7 +44,7 @@
   // ---------- theme
   const root = document.documentElement;
   const setTheme = t => { root.classList.toggle("z-dark", t === "dark"); try { localStorage.setItem("z-theme", t); } catch (e) {} paint(); };
-  try { if (localStorage.getItem("z-theme") === "dark") root.classList.add("z-dark"); } catch (e) {}
+  try { if (localStorage.getItem("materials:z-theme") === "dark") root.classList.add("z-dark"); } catch (e) {}
 
   // ---------- rail
   const NAV = [["00 Home", "home", "Home"], ["Chapters", "book", "Learn"], ["Trainers", "target", "Practise"], ["Labs", "flask", "Labs"],

@@ -1,6 +1,6 @@
 // Materials service worker: the app works offline, and every page you open is kept for offline use.
 // Vault files are fetched with ?h=<content hash>, so a cached copy is always the right version.
-const VER = "cdb8a29f26-adce1dc22b";
+const VER = "3370f509fb-dff6af810f";
 const SHELL = "ms-shell-" + VER, VAULT = "ms-v", FONTS = "ms-fonts";
 const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "app/config.js", "app/base.css", "app/vault.css", "app/web.css", "app/polish.css", "app/remaster.css", "app/remaster.js", "app/store.js", "app/vault.js", "app/obsidian.js", "app/render.js", "app/main.js", "app/review.js", "app/a11y.js", "app/sync.js", "app/pages.js", "app/offline.js", "app/bounce.js", "app/bounce.css", "app/extras.js", "app/pick.js", "app/pick.css",
   "app/vendor/markdown-it.min.js", "app/vendor/katex.min.js", "app/vendor/katex.min.css", "app/vendor/mhchem.min.js", "icons/icon.svg", "icons/icon-192.png"];
